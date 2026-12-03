@@ -7,10 +7,10 @@
 #define gpuSetDevice cudaSetDevice
 
 // Data allocation
-#define gpuHostMalloc cudaHostMalloc
+#define gpuHostMalloc cudaMallocHost
 #define gpuMalloc cudaMalloc
 #define gpuFree cudaFree
-#define gpuHostFree cudaHostFree
+#define gpuHostFree cudaFreeHost
 
 // Error Handling
 #define gpuError cudaError

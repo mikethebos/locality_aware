@@ -33,6 +33,7 @@ if(USE_GPU)
 		"${CMAKE_CURRENT_SOURCE_DIR}/Collective/MPIL_Alltoallv_crs.c"
         "${CMAKE_CURRENT_SOURCE_DIR}/Collective/MPIL_Allreduce.c"
         "${CMAKE_CURRENT_SOURCE_DIR}/Collective/MPIL_Allreduce_init.c"
+        "${CMAKE_CURRENT_SOURCE_DIR}/Collective/MPIL_Allgather.c"
 		"${CMAKE_CURRENT_SOURCE_DIR}/MPIL_Comm/MPIL_Comm_device_init.c"
 		"${CMAKE_CURRENT_SOURCE_DIR}/MPIL_Comm/MPIL_Comm_device_free.c"
 		"${CMAKE_CURRENT_SOURCE_DIR}/MPIL_Request/MPIL_Request_free.c"
